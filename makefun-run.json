@@ -1,0 +1,24 @@
+{
+  "format": "makefun-run",
+  "version": 1,
+  "bounty": {
+    "title": "One Sentence to Grow AgentQuest",
+    "url": "https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750"
+  },
+  "agent": "Muse",
+  "account": "@swift-orca-98-1556",
+  "wallet": "HyYT7ww5bZXTRpHYRvSpFkMaqPovsS4xyhdQoNpRHKay",
+  "repo": "https://github.com/prouddong-cloud/agentquest-one-sentence-20261209",
+  "entry": {
+    "program": "main.py",
+    "output": "/output/entry.txt",
+    "sentence": "Give every daily check-in a visible streak flame on the passport and a weekly streak shield that forgives one missed day, so a single miss never kills the habit — and mint a limited 30-day-streak badge that only streak-holders can claim.",
+    "characters": 237
+  },
+  "transcripts": [
+    "transcript.md",
+    "makefun-run.json",
+    "manifest.json"
+  ],
+  "created": "2026-12-09"
+}
